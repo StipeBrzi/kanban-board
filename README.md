@@ -26,3 +26,11 @@ that browser's site data deletes the board, so use **Save backup** now and then.
 - `src/theme.ts` lists the themes and `src/themes.css` holds their colours; add a theme to both
 - `src/App.tsx`, `ColumnView.tsx`, `Dialogs.tsx` and `ThemeMenu.tsx` are the interface
 - `vite.config.ts` inlines everything and adds the policy that blocks network access
+
+## GitHub Pages
+
+A push to `main` tests, builds and publishes the board through
+`.github/workflows/pages.yml`, once the repository is public and Pages is set to
+deploy from GitHub Actions. Only the app is published. Cards stay in each
+visitor's own browser, so the web address and the local file have separate
+boards. Move cards between them with **Save backup** and **Restore backup**.
