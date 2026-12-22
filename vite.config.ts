@@ -20,7 +20,17 @@ const blockNetwork: Plugin = {
   ],
 }
 
+// The redirect in index.html is only for the source file, not the built page.
+const stripSourceOnly: Plugin = {
+  name: 'strip-source-only',
+  apply: 'build',
+  transformIndexHtml: {
+    order: 'pre',
+    handler: (html) => html.replace(/\s*<!-- source-only -->[\s\S]*?<!-- \/source-only -->/, ''),
+  },
+}
+
 // Everything is inlined into dist/index.html so it opens with a double-click.
 export default defineConfig({
-  plugins: [react(), viteSingleFile(), blockNetwork],
+  plugins: [stripSourceOnly, react(), viteSingleFile(), blockNetwork],
 })

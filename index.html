@@ -8,6 +8,13 @@
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231d4350'/%3E%3Crect x='5' y='6' width='6' height='20' fill='%23f8d568'/%3E%3Crect x='13' y='6' width='6' height='12' fill='%239ccbea'/%3E%3Crect x='21' y='6' width='6' height='7' fill='%23a5d6a0'/%3E%3C/svg%3E"
     />
     <title>Kanban board</title>
+    <!-- source-only -->
+    <script>
+      // Browsers can't run the source files directly, which would leave a blank
+      // page. If this file is opened by double-click, go to the built board.
+      if (location.protocol === 'file:') location.replace('dist/index.html')
+    </script>
+    <!-- /source-only -->
   </head>
   <body>
     <div id="root"></div>
