@@ -1,0 +1,98 @@
+/*
+  One block per theme. The same variables style the page and the small previews
+  in the theme menu, because both carry a data-theme attribute.
+
+  --tint is how much of a card's colour fills it: a hint in most themes, solid
+  paper in Petrol.
+*/
+[data-theme] {
+  --tint: 8%;
+  --edge: 25%;
+  --card-text: var(--text);
+  --urgent: var(--danger);
+  --on-urgent: var(--on-danger);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #dfe6ee; --column: #eef2f6; --card: #ffffff; --line: #c3ced9;
+  --text: #18222d; --muted: #4c5a69; --accent: #2352c8; --on-accent: #ffffff;
+  --danger: #b3202c; --on-danger: #ffffff;
+  --yellow: #f0b400; --blue: #2f86eb; --green: #2ea65a; --pink: #e2508f;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #14171c; --column: #1d2128; --card: #292e37; --line: #3b424e;
+  --text: #e8ebf0; --muted: #a3adba; --accent: #86b4ff; --on-accent: #10151d;
+  --danger: #ff8a8a; --on-danger: #2a0d0f;
+  --yellow: #f2c14e; --blue: #64a8ff; --green: #5fce8a; --pink: #f583b4;
+}
+[data-theme='petrol'] {
+  color-scheme: dark;
+  --tint: 100%; --edge: 100%; --card-text: #14262d; --urgent: #a3161a; --on-urgent: #ffffff;
+  --bg: #1d4350; --column: #173843; --card: #f3f6f6; --line: #4c7682;
+  --text: #eaf2f3; --muted: #b5cdd4; --accent: #f8d568; --on-accent: #14262d;
+  --danger: #ffa19c; --on-danger: #3a0b0c;
+  --yellow: #f8d568; --blue: #9ccbea; --green: #a5d6a0; --pink: #f4adbb;
+}
+/* draculatheme.com */
+[data-theme='dracula'] {
+  color-scheme: dark;
+  --bg: #21222c; --column: #282a36; --card: #383a4a; --line: #565a75;
+  --text: #f8f8f2; --muted: #b4bad6; --accent: #bd93f9; --on-accent: #21222c;
+  --danger: #ff8080; --on-danger: #21222c;
+  --yellow: #f1fa8c; --blue: #8be9fd; --green: #50fa7b; --pink: #ff79c6;
+}
+/* nordtheme.com */
+[data-theme='nord'] {
+  color-scheme: dark;
+  --bg: #2e3440; --column: #373e4c; --card: #434c5e; --line: #5b667c;
+  --text: #eceff4; --muted: #c3cbd9; --accent: #88c0d0; --on-accent: #2e3440;
+  --danger: #f0a3aa; --on-danger: #2e3440;
+  --yellow: #ebcb8b; --blue: #81a1c1; --green: #a3be8c; --pink: #b48ead;
+}
+/* catppuccin.com, Mocha and Latte */
+[data-theme='mocha'] {
+  color-scheme: dark;
+  --bg: #11111b; --column: #1e1e2e; --card: #313244; --line: #45475a;
+  --text: #cdd6f4; --muted: #a6adc8; --accent: #cba6f7; --on-accent: #11111b;
+  --danger: #f38ba8; --on-danger: #11111b;
+  --yellow: #f9e2af; --blue: #89b4fa; --green: #a6e3a1; --pink: #f5c2e7;
+}
+[data-theme='latte'] {
+  color-scheme: light;
+  --bg: #dce0e8; --column: #e6e9ef; --card: #f8f9fb; --line: #bcc0cc;
+  --text: #3f4259; --muted: #55586f; --accent: #8839ef; --on-accent: #ffffff;
+  --danger: #c00d33; --on-danger: #ffffff;
+  --yellow: #df8e1d; --blue: #1e66f5; --green: #40a02b; --pink: #ea76cb;
+}
+/* github.com/morhetz/gruvbox */
+[data-theme='gruvbox'] {
+  color-scheme: dark;
+  --bg: #1d2021; --column: #282828; --card: #3c3836; --line: #595048;
+  --text: #ebdbb2; --muted: #bdae93; --accent: #fe8019; --on-accent: #1d2021;
+  --danger: #ff8170; --on-danger: #1d2021;
+  --yellow: #fabd2f; --blue: #83a598; --green: #b8bb26; --pink: #d3869b;
+}
+/* ethanschoonover.com/solarized */
+[data-theme='solarized'] {
+  color-scheme: light;
+  --bg: #e4ddc8; --column: #eee8d5; --card: #fdf6e3; --line: #c9c3ae;
+  --text: #073642; --muted: #48606a; --accent: #1a6ca8; --on-accent: #ffffff;
+  --danger: #b52320; --on-danger: #ffffff;
+  --yellow: #b58900; --blue: #268bd2; --green: #859900; --pink: #d33682;
+}
+/* github.com/folke/tokyonight.nvim */
+[data-theme='tokyo'] {
+  color-scheme: dark;
+  --bg: #16161e; --column: #1f2030; --card: #2b2e44; --line: #414868;
+  --text: #c8d1f7; --muted: #a0a9cf; --accent: #7aa2f7; --on-accent: #16161e;
+  --danger: #f98fa3; --on-danger: #16161e;
+  --yellow: #e0af68; --blue: #7aa2f7; --green: #9ece6a; --pink: #bb9af7;
+}
+
+[data-color='yellow'] { --hue: var(--yellow); }
+[data-color='blue'] { --hue: var(--blue); }
+[data-color='green'] { --hue: var(--green); }
+[data-color='pink'] { --hue: var(--pink); }
+[data-color='white'] { --hue: var(--card); }

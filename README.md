@@ -22,6 +22,7 @@ that browser's site data deletes the board, so use **Save backup** now and then.
     npm run build    # type-checks and writes the single file dist/index.html
 
 - `src/board.ts` holds the data types and every change to a board
-- `src/storage.ts` loads and saves
-- `src/App.tsx`, `ColumnView.tsx` and `Dialogs.tsx` are the interface
+- `src/storage.ts` loads and saves the board
+- `src/theme.ts` lists the themes and `src/themes.css` holds their colours; add a theme to both
+- `src/App.tsx`, `ColumnView.tsx`, `Dialogs.tsx` and `ThemeMenu.tsx` are the interface
 - `vite.config.ts` inlines everything and adds the policy that blocks network access

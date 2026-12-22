@@ -20,6 +20,7 @@ import * as b from './board'
 import { CardFace, ColumnView } from './ColumnView'
 import { CardDialog, ColumnDialog } from './Dialogs'
 import { useBoard } from './storage'
+import { ThemeMenu } from './ThemeMenu'
 
 // Prefer the card under the pointer. In a gap or the empty space of a column,
 // use that column's nearest card, or the column itself when it has none.
@@ -144,6 +145,7 @@ export default function App() {
     <>
       <header>
         <h1>Kanban board</h1>
+        <ThemeMenu />
         <button className="quiet" onClick={saveBackup}>
           Save backup
         </button>
@@ -180,6 +182,7 @@ export default function App() {
             <ColumnView
               key={column.id}
               column={column}
+              isTarget={activeId !== null && b.findColumn(board, activeId)?.id === column.id}
               finished={i > 0 && i === board.columns.length - 1}
               onEdit={() => setEditing({ type: 'column', id: column.id })}
               onOpenCard={(id) => setEditing({ type: 'card', id })}

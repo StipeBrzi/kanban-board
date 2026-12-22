@@ -109,6 +109,8 @@ function AddCard({ columnName, onAdd }: { columnName: string; onAdd: (title: str
 
 export function ColumnView(props: {
   column: Column
+  /** A dragged card would land here. */
+  isTarget: boolean
   /** Cards in the last column count as finished, so they are never overdue. */
   finished: boolean
   onEdit: () => void
@@ -118,7 +120,7 @@ export function ColumnView(props: {
   const { column } = props
   const { setNodeRef } = useDroppable({ id: column.id, data: { isColumn: true } })
   return (
-    <section ref={setNodeRef} className="column" aria-label={column.name}>
+    <section ref={setNodeRef} className={props.isTarget ? 'column target' : 'column'} aria-label={column.name}>
       <h2>
         <button className="quiet" title="Rename, move or delete" onClick={props.onEdit}>
           <span className="column-name">{column.name}</span>
